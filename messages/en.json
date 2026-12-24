@@ -173,6 +173,103 @@
       "costsText": "Transport, storage, commission and expected loss are listed line by line, and estimates are marked as estimates.",
       "privacyTitle": "The farmer's details stay private",
       "privacyText": "Buyers never see the farmer's name, lowest price or net return."
+    },
+    "nav": {
+      "label": "On this page",
+      "compare": "Compare buyers",
+      "how": "How it works",
+      "costs": "Costs",
+      "trust": "Fairness"
+    },
+    "hero": {
+      "card": "One harvest, two offers",
+      "highest": "Highest price",
+      "best": "Best for the farmer",
+      "keeps": "The farmer keeps",
+      "more": "<money></money> more, from the lower price"
+    },
+    "board": {
+      "text": "Put the same three offers in order twice. The buyer at the top changes.",
+      "order": "Order of the buyers",
+      "byPrice": "By offered price",
+      "byNet": "By what the farmer keeps"
+    },
+    "problem": {
+      "title": "A price per maund tells only half the story",
+      "text": "The costs come later, and they come out of the farmer's money.",
+      "today": "The problem",
+      "answer": "With HarvestLink",
+      "priceNow": "The farmer hears one number: the price.",
+      "priceThen": "The farmer sees what is left after every cost.",
+      "costNow": "Transport and storage are taken off after the sale.",
+      "costThen": "They are estimated and shown before anyone agrees.",
+      "sayNow": "A deal can be made without asking the farmer.",
+      "sayThen": "Without the farmer's recorded yes, there is no sale."
+    },
+    "scene": {
+      "title": "Follow one harvest to its buyer",
+      "text": "Choose a buyer. The load leaves the farm in Okara, and you see what the road costs.",
+      "choose": "Choose a buyer",
+      "farm": "Farm, Okara",
+      "store": "Cold storage",
+      "faisalabad": "Faisalabad",
+      "lahore": "Lahore",
+      "multan": "Multan",
+      "distance": "Distance",
+      "km": "<n>{km}</n> km",
+      "viaStore": "Waits nine days in cold storage, because this buyer needs it later.",
+      "direct": "Goes straight from the farm to the buyer.",
+      "drag": "Drag to turn the view. Distances are not to scale.",
+      "show": "Show in 3D",
+      "size": "Downloads about <n>1</n> MB"
+    },
+    "costs": {
+      "title": "Every rupee has a line",
+      "text": "This is the sale to Faisalabad from the sample above, from the full value to the money the farmer keeps.",
+      "value": "Value at the offered price",
+      "loss": "Produce lost on the way",
+      "commission": "Commission and handling",
+      "keeps": "The farmer keeps",
+      "lesson": "Multan offers <price></price> more per maund. The farmer would keep <money></money> less.",
+      "why": "The road to Multan is the longest, so its transport costs the most."
+    },
+    "people": {
+      "title": "Everyone the harvest needs, around the farmer",
+      "farmer": "Farmer",
+      "farmerText": "Makes the decision",
+      "agent": "Agent",
+      "agentText": "Registers the harvest, compares buyers and records the farmer's answer.",
+      "buyer": "Buyer",
+      "buyerText": "Publishes what is needed, and accepts, declines or offers new terms.",
+      "storage": "Storage owner",
+      "storageText": "Lists free space and approves requests to use it.",
+      "transport": "Transporter",
+      "transportText": "Takes the load and records each step until it is delivered."
+    },
+    "trust": {
+      "question": "Does the farmer accept this sale?",
+      "accepts": "Farmer accepts",
+      "declines": "Farmer declines",
+      "caption": "Both answers have the same size and colour. The page never pushes the farmer to say yes.",
+      "estimateTitle": "An estimate is called an estimate",
+      "estimateText": "After delivery, the confirmed result stands beside the first estimate."
+    },
+    "impact": {
+      "title": "What a better choice can be worth",
+      "net": "more for the farmer than from the highest offer",
+      "road": "less spent on transport than for the highest offer",
+      "consent": "sales confirmed without the farmer's yes. The database refuses them.",
+      "languages": "languages on every page: English, Urdu and Roman Urdu",
+      "note": "The two amounts come from the sample sale on this page. They are not measured results or a promise."
+    },
+    "closing": {
+      "title": "The harvest is ready. Sell it where it counts.",
+      "text": "Join as an agent, buyer, storage owner or transporter. An administrator checks every new account."
+    },
+    "footerNav": {
+      "page": "This page",
+      "account": "Account",
+      "language": "Choose a language"
     }
   },
   "pages": {

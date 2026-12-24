@@ -173,6 +173,103 @@
       "costsText": "Kiraaya, godaam, commission aur mutawaqqe nuqsaan alag alag likhay hotay hain, aur andaazay par andaaza likha hota hai.",
       "privacyTitle": "Kisaan Ki Maloomaat Mehfooz Rehti Hain",
       "privacyText": "Khareedar ko kisaan ka naam, kam se kam qeemat ya khaalis aamdani kabhi nazar nahin aati."
+    },
+    "nav": {
+      "label": "Is Safhay Par",
+      "compare": "Khareedaron Ka Muwazna",
+      "how": "Tareeqa",
+      "costs": "Kharchay",
+      "trust": "Insaaf"
+    },
+    "hero": {
+      "card": "Aik Fasal, Do Sauday",
+      "highest": "Sab Se Oonchi Qeemat",
+      "best": "Kisaan Ke Liye Sab Se Achha",
+      "keeps": "Kisaan Ko Bachtay Hain",
+      "more": "Kam qeemat par bhi <money></money> zyada"
+    },
+    "board": {
+      "text": "Inhi teen saudon ko do tarah tarteeb dein. Sab se oopar wala khareedar badal jata hai.",
+      "order": "Khareedaron Ki Tarteeb",
+      "byPrice": "Qeemat Ke Hisaab Se",
+      "byNet": "Kisaan Ki Bachat Ke Hisaab Se"
+    },
+    "problem": {
+      "title": "Fi Man Qeemat Sirf Aadhi Baat Batati Hai",
+      "text": "Kharchay baad mein nikaltay hain, aur kisaan ke paison mein se nikaltay hain.",
+      "today": "Masla",
+      "answer": "HarvestLink Ke Saath",
+      "priceNow": "Kisaan ko sirf aik baat batayi jati hai: qeemat.",
+      "priceThen": "Kisaan dekhta hai ke har kharch ke baad kitna bachta hai.",
+      "costNow": "Gaari aur godaam ke paisay sauday ke baad kattay hain.",
+      "costThen": "In ka andaaza sauda tay honay se pehle saamnay hota hai.",
+      "sayNow": "Kisaan se poochay baghair bhi sauda ho sakta hai.",
+      "sayThen": "Jab tak kisaan ki haan darj na ho, sauda nahin hota."
+    },
+    "scene": {
+      "title": "Aik Fasal Ko Khareedar Tak Jatay Dekhein",
+      "text": "Khareedar chunein. Maal Okara ke khet se nikalta hai, aur aap dekhtay hain ke raastay par kitna kharch aata hai.",
+      "choose": "Khareedar Chunein",
+      "farm": "Khet, Okara",
+      "store": "Cold Storage",
+      "faisalabad": "Faisalabad",
+      "lahore": "Lahore",
+      "multan": "Multan",
+      "distance": "Faasla",
+      "km": "<n>{km}</n> kilometre",
+      "viaStore": "Nau din cold storage mein rehta hai, kyunke is khareedar ko maal baad mein chahiye.",
+      "direct": "Khet se seedha khareedar ke paas jata hai.",
+      "drag": "Ghumanay ke liye kheinchein. Faaslay paimaanay ke mutabiq nahin hain.",
+      "show": "3D Mein Dekhein",
+      "size": "Taqreeban <n>1</n> MB download hoga"
+    },
+    "costs": {
+      "title": "Har Rupay Ka Hisaab Saamnay",
+      "text": "Yeh oopar walay namoonay mein Faisalabad ka sauda hai: poori qeemat se le kar us raqam tak jo kisaan ko bachti hai.",
+      "value": "Khareedar Ki Qeemat Par Kul Raqam",
+      "loss": "Raastay Mein Kharaab Honay Wala Maal",
+      "commission": "Commission Aur Mazdoori",
+      "keeps": "Kisaan Ko Bachtay Hain",
+      "lesson": "Multan fi man <price></price> zyada deta hai, magar kisaan ko <money></money> kam bachtay hain.",
+      "why": "Multan ka raasta sab se lamba hai, is liye gaari ka kiraaya bhi sab se zyada hai."
+    },
+    "people": {
+      "title": "Fasal Ke Sab Saathi, Kisaan Ke Gird",
+      "farmer": "Kisaan",
+      "farmerText": "Faisla karta hai",
+      "agent": "Agent",
+      "agentText": "Fasal darj karta hai, khareedaron ka muwazna karta hai aur kisaan ka jawab likhta hai.",
+      "buyer": "Khareedar",
+      "buyerText": "Apni zaroorat likhta hai, aur sauda maanta hai, inkaar karta hai ya nayi shartein bhejta hai.",
+      "storage": "Godaam Ka Maalik",
+      "storageText": "Khaali jagah batata hai aur darkhwastein manzoor karta hai.",
+      "transport": "Gaari Wala",
+      "transportText": "Maal uthata hai aur pohanchnay tak har qadam darj karta hai."
+    },
+    "trust": {
+      "question": "Kya kisaan ko yeh sauda manzoor hai?",
+      "accepts": "Kisaan Ko Manzoor Hai",
+      "declines": "Kisaan Ko Manzoor Nahin",
+      "caption": "Dono jawab aik hi size aur rang ke hain. Safha kisaan par haan kehnay ka dabao nahin daalta.",
+      "estimateTitle": "Andaazay Ko Andaaza Hi Kaha Jata Hai",
+      "estimateText": "Maal pohanchnay ke baad asal raqam pehle andaazay ke saath dikhayi jati hai."
+    },
+    "impact": {
+      "title": "Behtar Faislay Se Kitna Farq Par Sakta Hai",
+      "net": "zyada bachtay hain, sab se oonchi qeemat walay sauday ke muqaablay mein",
+      "road": "gaari par kam kharch, sab se oonchi qeemat walay sauday ke muqaablay mein",
+      "consent": "sauday kisaan ki haan ke baghair pakkay hotay hain. Database inhein rok deta hai.",
+      "languages": "zabaanein har safhay par: English, Urdu aur Roman Urdu",
+      "note": "Dono raqmein isi safhay ke namoonay se li gayi hain. Yeh asal nataij ya waada nahin hain."
+    },
+    "closing": {
+      "title": "Fasal Tayyar Hai. Wahan Baichein Jahan Faida Ho.",
+      "text": "Agent, khareedar, godaam ke maalik ya gaari walay ke taur par shaamil hon. Har naye account ko muntazim dekhta hai."
+    },
+    "footerNav": {
+      "page": "Yeh Safha",
+      "account": "Account",
+      "language": "Zabaan Chunein"
     }
   },
   "pages": {
